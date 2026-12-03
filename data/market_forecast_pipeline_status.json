@@ -1,22 +1,17 @@
 {
-  "pipeline_status": "RENEWABLE_TARGET_STALE",
+  "pipeline_status": "PUBLISHED",
+  "publication_mode": {
+    "csv": "ATOMIC_REPLACE",
+    "manifest": "ATOMIC_REPLACE"
+  },
   "bundle_health": {
-    "status": "STALE_TARGET",
-    "target_date": "2026-11-30",
-    "expected_target_date": "2026-12-01",
-    "forecast_created_utc": "2026-11-30T23:22:39.181795+00:00",
-    "target_start_utc": "2026-11-30T00:00:00+00:00",
+    "status": "RECONSTRUCTED",
+    "target_date": "2026-12-03",
+    "expected_target_date": "2026-12-03",
+    "forecast_created_utc": "2026-12-03T12:33:35.964509+00:00",
+    "target_start_utc": "2026-12-03T00:00:00+00:00",
     "issued_before_target_start": false,
-    "age_hours_at_target_start": -23.37755049861111
+    "age_hours_at_target_start": -12.559990141388889
   },
-  "candidate_health": {
-    "status": "STALE_TIME",
-    "target_date": "2026-12-01",
-    "expected_target_date": "2026-12-01",
-    "forecast_created_utc": "2026-12-02T07:56:07.296206+00:00",
-    "target_start_utc": "2026-12-01T00:00:00+00:00",
-    "issued_before_target_start": false,
-    "age_hours_at_target_start": -31.935360057222223
-  },
-  "expected_target_date": "2026-12-01"
+  "expected_target_date": "2026-12-03"
 }
