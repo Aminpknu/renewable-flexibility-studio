@@ -1,7 +1,7 @@
 {
   "schema_version": "1.1",
   "target_date": "2026-12-04",
-  "forecast_created_utc": "2026-12-04T08:35:54.783964+00:00",
+  "forecast_created_utc": "2026-12-04T19:01:11.149853+00:00",
   "source": "Elexon APXMIDP Market Index Data",
   "semantic_label": "forecast of short-term GB wholesale market reference; not day-ahead auction price",
   "history_start": "2026-09-05",
@@ -20,7 +20,7 @@
   },
   "period_count": 48,
   "row_count": 48,
-  "sha256": "bbb90f977502cb8805566bf696db110b6288b94bcc4ba4831563ef36c5a92b00",
+  "sha256": "f679cace14b54c2078bd88d26d310aab5972c88268972af27c4c955a31f5a104",
   "sha256_normalisation": "UTF-8 text with LF line endings",
   "target_start_utc": "2026-12-04T00:00:00+00:00",
   "issued_before_target_start": false,

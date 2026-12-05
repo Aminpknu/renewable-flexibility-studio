@@ -6,12 +6,12 @@
   },
   "bundle_health": {
     "status": "RECONSTRUCTED",
-    "target_date": "2026-12-04",
-    "expected_target_date": "2026-12-04",
-    "forecast_created_utc": "2026-12-04T19:01:11.149853+00:00",
-    "target_start_utc": "2026-12-04T00:00:00+00:00",
+    "target_date": "2026-12-05",
+    "expected_target_date": "2026-12-05",
+    "forecast_created_utc": "2026-12-05T18:46:29.114607+00:00",
+    "target_start_utc": "2026-12-05T00:00:00+00:00",
     "issued_before_target_start": false,
-    "age_hours_at_target_start": -19.019763848055554
+    "age_hours_at_target_start": -18.774754057499997
   },
-  "expected_target_date": "2026-12-04"
+  "expected_target_date": "2026-12-05"
 }
