@@ -13,10 +13,10 @@
     "status": "STALE_TIME",
     "target_date": "2026-12-14",
     "expected_target_date": "2026-12-14",
-    "forecast_created_utc": "2026-12-15T07:36:59.132260+00:00",
+    "forecast_created_utc": "2026-12-16T04:44:57.921621+00:00",
     "target_start_utc": "2026-12-14T00:00:00+00:00",
     "issued_before_target_start": false,
-    "age_hours_at_target_start": -31.616425627777776
+    "age_hours_at_target_start": -52.749422672499996
   },
   "expected_target_date": "2026-12-14"
 }
