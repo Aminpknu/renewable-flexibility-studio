@@ -1,15 +1,15 @@
 {
   "schema_version": "1.1",
-  "target_date": "2026-12-18",
-  "forecast_created_utc": "2026-12-17T16:31:01.178451+00:00",
+  "target_date": "2026-12-19",
+  "forecast_created_utc": "2026-12-18T16:13:29.852526+00:00",
   "source": "Elexon APXMIDP Market Index Data",
   "semantic_label": "forecast of short-term GB wholesale market reference; not day-ahead auction price",
-  "history_start": "2026-09-19",
-  "history_end": "2026-12-16",
+  "history_start": "2026-09-20",
+  "history_end": "2026-12-17",
   "retrieved_history_days": 89,
   "method": {
     "method": "expanding_ridge_calendar_and_prior_price_lags",
-    "target_date": "2026-12-18",
+    "target_date": "2026-12-19",
     "history_days": 89,
     "training_rows": 3938,
     "training_days_with_complete_features": 82,
@@ -20,9 +20,9 @@
   },
   "period_count": 48,
   "row_count": 48,
-  "sha256": "2f1c4a7e38c55b1573750d8313ad0c01821382f552a8ec8923738788cd472c6c",
+  "sha256": "06c18ad77c6c7ac48686bb6065a6853b31e42f1780f7238bc3963b7ba16d0b69",
   "sha256_normalisation": "UTF-8 text with LF line endings",
-  "target_start_utc": "2026-12-18T00:00:00+00:00",
+  "target_start_utc": "2026-12-19T00:00:00+00:00",
   "issued_before_target_start": true,
   "operational_status": "pre_delivery_issue"
 }
