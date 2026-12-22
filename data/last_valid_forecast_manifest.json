@@ -3,15 +3,15 @@
   "bundle_type": "latest_day_ahead_forecast",
   "source_repository": "https://github.com/Aminpknu/gb-renewable-forecast",
   "source_file": "latest_forecast.csv",
-  "source_revision": "06c9d2cf5248aaca2ad31cc697c818e9c36c2ccb",
-  "target_date": "2026-12-21",
-  "forecast_created_utc": "2026-12-20T14:42:56+00:00",
+  "source_revision": "7feeb66eabd589eacc4696dc2859a1c29c6ac43c",
+  "target_date": "2026-12-22",
+  "forecast_created_utc": "2026-12-21T18:02:19+00:00",
   "row_count": 48,
-  "sha256": "9faae6f79723c0a59438efee01caf5f5407c94cfea94c5d7c06af416143e177c",
+  "sha256": "d51dfcf4a72297c171a56a62eb419aa74c5f2b1038cb1c864dfc82d6164b26fd",
   "health_at_publication": {
     "status": "CURRENT",
-    "issue_age_hours": 4.172009195833333,
-    "target_lag_days": -1
+    "issue_age_hours": 6.634480754722222,
+    "target_lag_days": 0
   },
   "source_summary_file": "latest_forecast_summary.json"
 }
