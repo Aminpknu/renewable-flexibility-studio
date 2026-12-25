@@ -1,13 +1,17 @@
 {
-  "pipeline_status": "RETAINED_LIVE_BUNDLE",
+  "pipeline_status": "PUBLISHED",
+  "publication_mode": {
+    "csv": "ATOMIC_REPLACE",
+    "manifest": "ATOMIC_REPLACE"
+  },
   "bundle_health": {
     "status": "LIVE",
-    "target_date": "2026-12-25",
-    "expected_target_date": "2026-12-25",
-    "forecast_created_utc": "2026-12-24T17:14:56.108544+00:00",
-    "target_start_utc": "2026-12-25T00:00:00+00:00",
+    "target_date": "2026-12-26",
+    "expected_target_date": "2026-12-26",
+    "forecast_created_utc": "2026-12-25T17:14:01.173716+00:00",
+    "target_start_utc": "2026-12-26T00:00:00+00:00",
     "issued_before_target_start": true,
-    "age_hours_at_target_start": 6.75108096
+    "age_hours_at_target_start": 6.766340634444444
   },
-  "expected_target_date": "2026-12-25"
+  "expected_target_date": "2026-12-26"
 }
