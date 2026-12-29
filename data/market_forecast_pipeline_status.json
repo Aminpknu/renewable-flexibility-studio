@@ -5,13 +5,13 @@
     "manifest": "ATOMIC_REPLACE"
   },
   "bundle_health": {
-    "status": "RECONSTRUCTED",
-    "target_date": "2026-12-29",
-    "expected_target_date": "2026-12-29",
-    "forecast_created_utc": "2026-12-29T17:57:16.845588+00:00",
-    "target_start_utc": "2026-12-29T00:00:00+00:00",
-    "issued_before_target_start": false,
-    "age_hours_at_target_start": -17.954679329999998
+    "status": "LIVE",
+    "target_date": "2026-12-30",
+    "expected_target_date": "2026-12-30",
+    "forecast_created_utc": "2026-12-29T23:30:51.783858+00:00",
+    "target_start_utc": "2026-12-30T00:00:00+00:00",
+    "issued_before_target_start": true,
+    "age_hours_at_target_start": 0.485615595
   },
-  "expected_target_date": "2026-12-29"
+  "expected_target_date": "2026-12-30"
 }
